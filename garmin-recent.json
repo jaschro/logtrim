@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T19:32:40Z",
-  "today": "2026-11-28",
+  "fetchedAt": "2026-11-29T01:52:05Z",
+  "today": "2026-11-29",
   "recentActivities": [
     {
       "activityId": 25218742263,
@@ -358,47 +358,21 @@
       "calories": 369.0,
       "elevationGain": 4.0,
       "avgPace": 1.8760000467300415
-    },
-    {
-      "activityId": 25081393631,
-      "date": "2026-11-14",
-      "type": "walking",
-      "name": "Jupiter Walking",
-      "durationMins": 37.1,
-      "distanceMiles": 1.81,
-      "avgHR": 68.0,
-      "maxHR": 80.0,
-      "calories": 176.0,
-      "elevationGain": 1.0,
-      "avgPace": 1.309999942779541
-    },
-    {
-      "activityId": 25080878376,
-      "date": "2026-11-14",
-      "type": "treadmill_running",
-      "name": "Treadmill Running",
-      "durationMins": 15.2,
-      "distanceMiles": 0.28,
-      "avgHR": 89.0,
-      "maxHR": 97.0,
-      "calories": 74.0,
-      "elevationGain": null,
-      "avgPace": 0.5009999871253967
     }
   ],
   "todayStats": {
-    "steps": 393,
-    "floors": 0.0,
+    "steps": 3838,
+    "floors": 2.2792,
     "restingHR": 45,
-    "activeCalories": 3.0,
-    "bodyBattery": 99,
-    "stressAvg": 16,
-    "weeklySteps": 91877
+    "activeCalories": 83.0,
+    "bodyBattery": null,
+    "stressAvg": 20,
+    "weeklySteps": 86269
   },
   "trainingReadiness": {
-    "score": 91,
-    "level": "HIGH",
-    "feedback": "WELL_RECOVERED"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
@@ -424,9 +398,9 @@
     "avgRespirationRate": 14.0,
     "avgSpO2": 94.0
   },
-  "spo2Avg": 93.0,
+  "spo2Avg": null,
   "respiration": {
-    "avgWaking": 14.0,
-    "avgSleep": 14.0
+    "avgWaking": null,
+    "avgSleep": null
   }
 }
