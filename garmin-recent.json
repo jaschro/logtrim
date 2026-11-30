@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-11-30T02:26:04Z",
+  "fetchedAt": "2026-11-30T12:56:41Z",
   "today": "2026-11-30",
   "recentActivities": [
+    {
+      "activityId": 25241218803,
+      "date": "2026-11-29",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "durationMins": 34.8,
+      "distanceMiles": 1.64,
+      "avgHR": 84.0,
+      "maxHR": 100.0,
+      "calories": 168.0,
+      "elevationGain": 10.0,
+      "avgPace": 1.2640000581741333,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 890.282
+        },
+        {
+          "zone": 2,
+          "secsInZone": 5.0
+        },
+        {
+          "zone": 3,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25239713978,
       "date": "2026-11-29",
@@ -153,29 +188,7 @@
       "maxHR": 118.0,
       "calories": 285.0,
       "elevationGain": 21.0,
-      "avgPace": 4.138000011444092,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 1304.395
-        },
-        {
-          "zone": 2,
-          "secsInZone": 1389.995
-        },
-        {
-          "zone": 3,
-          "secsInZone": 21.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 4.138000011444092
     },
     {
       "activityId": 25186470404,
@@ -348,13 +361,13 @@
     }
   ],
   "todayStats": {
-    "steps": 5005,
-    "floors": 0.69455,
-    "restingHR": 45,
-    "activeCalories": 529.0,
-    "bodyBattery": null,
-    "stressAvg": 18,
-    "weeklySteps": 81024
+    "steps": 326,
+    "floors": 0.0,
+    "restingHR": 50,
+    "activeCalories": 12.0,
+    "bodyBattery": 32,
+    "stressAvg": 31,
+    "weeklySteps": 88146
   },
   "trainingReadiness": {
     "score": null,
@@ -385,9 +398,9 @@
     "avgRespirationRate": 13.0,
     "avgSpO2": 95.0
   },
-  "spo2Avg": null,
+  "spo2Avg": 93.0,
   "respiration": {
-    "avgWaking": null,
-    "avgSleep": null
+    "avgWaking": 15.0,
+    "avgSleep": 9.0
   }
 }
