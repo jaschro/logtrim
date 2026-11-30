@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-11-29T19:55:37Z",
-  "today": "2026-11-29",
+  "fetchedAt": "2026-11-30T02:26:04Z",
+  "today": "2026-11-30",
   "recentActivities": [
+    {
+      "activityId": 25239713978,
+      "date": "2026-11-29",
+      "type": "multi_sport",
+      "name": "Multisport",
+      "durationMins": 46.3,
+      "distanceMiles": null,
+      "avgHR": null,
+      "maxHR": 141.0,
+      "calories": 483.0,
+      "elevationGain": 0.0,
+      "avgPace": null,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 122.998
+        },
+        {
+          "zone": 2,
+          "secsInZone": 288.003
+        },
+        {
+          "zone": 3,
+          "secsInZone": 1987.814
+        },
+        {
+          "zone": 4,
+          "secsInZone": 352.999
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25218742263,
       "date": "2026-11-27",
@@ -153,29 +188,7 @@
       "maxHR": 124.0,
       "calories": 354.0,
       "elevationGain": 39.0,
-      "avgPace": 4.288000106811523,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 1976.252
-        },
-        {
-          "zone": 2,
-          "secsInZone": 1286.96
-        },
-        {
-          "zone": 3,
-          "secsInZone": 118.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 4.288000106811523
     },
     {
       "activityId": 25173598284,
@@ -332,55 +345,29 @@
       "calories": 184.0,
       "elevationGain": null,
       "avgPace": 0.0
-    },
-    {
-      "activityId": 25092725307,
-      "date": "2026-11-15",
-      "type": "walking",
-      "name": "Jupiter Walking",
-      "durationMins": 32.7,
-      "distanceMiles": 1.67,
-      "avgHR": 81.0,
-      "maxHR": 90.0,
-      "calories": 163.0,
-      "elevationGain": 0.0,
-      "avgPace": 1.3730000257492065
-    },
-    {
-      "activityId": 25089824870,
-      "date": "2026-11-15",
-      "type": "other",
-      "name": "Jupiter Jog",
-      "durationMins": 38.9,
-      "distanceMiles": 2.72,
-      "avgHR": 120.0,
-      "maxHR": 133.0,
-      "calories": 369.0,
-      "elevationGain": 4.0,
-      "avgPace": 1.8760000467300415
     }
   ],
   "todayStats": {
-    "steps": 4502,
+    "steps": 5005,
     "floors": 0.69455,
     "restingHR": 45,
-    "activeCalories": 101.0,
-    "bodyBattery": 84,
-    "stressAvg": 17,
-    "weeklySteps": 101360
+    "activeCalories": 529.0,
+    "bodyBattery": null,
+    "stressAvg": 18,
+    "weeklySteps": 81024
   },
   "trainingReadiness": {
-    "score": 95,
-    "level": "PRIME",
-    "feedback": "WELL_RESTED"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 128,
-    "vigorous": 112
+    "moderate": null,
+    "vigorous": null
   },
   "hrv": {
     "weeklyAvg": 46,
@@ -398,9 +385,9 @@
     "avgRespirationRate": 13.0,
     "avgSpO2": 95.0
   },
-  "spo2Avg": 94.0,
+  "spo2Avg": null,
   "respiration": {
-    "avgWaking": 14.0,
-    "avgSleep": 13.0
+    "avgWaking": null,
+    "avgSleep": null
   }
 }
