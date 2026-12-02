@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T05:31:00Z",
-  "today": "2026-12-01",
+  "fetchedAt": "2026-12-02T01:13:27Z",
+  "today": "2026-12-02",
   "recentActivities": [
     {
       "activityId": 25252094540,
@@ -387,42 +387,42 @@
     }
   ],
   "todayStats": {
-    "steps": 13766,
-    "floors": 3.64993,
-    "restingHR": 46,
-    "activeCalories": 428.0,
+    "steps": 2763,
+    "floors": 1.0,
+    "restingHR": 44,
+    "activeCalories": 96.0,
     "bodyBattery": null,
-    "stressAvg": 28,
-    "weeklySteps": 81765
+    "stressAvg": 20,
+    "weeklySteps": 72041
   },
   "trainingReadiness": {
-    "score": 94,
-    "level": "HIGH",
-    "feedback": "LOW_RECOVERY_NEEDS"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 93,
-    "vigorous": 1
+    "moderate": 103,
+    "vigorous": 3
   },
   "hrv": {
-    "weeklyAvg": 48,
+    "weeklyAvg": 49,
     "lastNight": null,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-11-30",
-    "durationHours": 9.1,
-    "score": 93,
-    "deepSleepMins": 94,
-    "lightSleepMins": 314,
-    "remSleepMins": 136,
-    "awakeMins": 14,
-    "avgRespirationRate": 14.0,
-    "avgSpO2": 94.0
+    "date": "2026-12-01",
+    "durationHours": 7.5,
+    "score": 92,
+    "deepSleepMins": 53,
+    "lightSleepMins": 257,
+    "remSleepMins": 138,
+    "awakeMins": 0,
+    "avgRespirationRate": 13.0,
+    "avgSpO2": 95.0
   },
   "spo2Avg": null,
   "respiration": {
