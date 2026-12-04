@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T01:36:30Z",
-  "today": "2026-12-03",
+  "fetchedAt": "2026-12-04T03:54:10Z",
+  "today": "2026-12-04",
   "recentActivities": [
     {
       "activityId": 25272571957,
@@ -332,55 +332,16 @@
       "calories": 65.0,
       "elevationGain": 3.0,
       "avgPace": 1.340999960899353
-    },
-    {
-      "activityId": 25137200923,
-      "date": "2026-11-19",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "durationMins": 70.8,
-      "distanceMiles": 3.67,
-      "avgHR": 84.0,
-      "maxHR": 109.0,
-      "calories": 368.0,
-      "elevationGain": 10.0,
-      "avgPace": 1.3910000324249268
-    },
-    {
-      "activityId": 25133850042,
-      "date": "2026-11-19",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "durationMins": 28.2,
-      "distanceMiles": 1.28,
-      "avgHR": 79.0,
-      "maxHR": 104.0,
-      "calories": 126.0,
-      "elevationGain": 11.0,
-      "avgPace": 1.2200000286102295
-    },
-    {
-      "activityId": 25133068800,
-      "date": "2026-11-19",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "durationMins": 14.8,
-      "distanceMiles": 0.79,
-      "avgHR": 82.0,
-      "maxHR": 104.0,
-      "calories": 79.0,
-      "elevationGain": 5.0,
-      "avgPace": 1.4240000247955322
     }
   ],
   "todayStats": {
-    "steps": 9165,
-    "floors": 1.38255,
-    "restingHR": 45,
-    "activeCalories": 188.0,
+    "steps": 528,
+    "floors": 0.0,
+    "restingHR": 48,
+    "activeCalories": 6.0,
     "bodyBattery": null,
-    "stressAvg": 21,
-    "weeklySteps": 87452
+    "stressAvg": 29,
+    "weeklySteps": 73790
   },
   "trainingReadiness": {
     "score": null,
@@ -396,20 +357,20 @@
     "vigorous": 3
   },
   "hrv": {
-    "weeklyAvg": 51,
+    "weeklyAvg": 52,
     "lastNight": null,
-    "status": "BALANCED"
+    "status": "UNBALANCED"
   },
   "sleep": {
-    "date": "2026-12-02",
-    "durationHours": 7.3,
-    "score": 94,
-    "deepSleepMins": 61,
-    "lightSleepMins": 259,
-    "remSleepMins": 117,
-    "awakeMins": 3,
-    "avgRespirationRate": 13.0,
-    "avgSpO2": 94.0
+    "date": "2026-12-03",
+    "durationHours": 4.1,
+    "score": 59,
+    "deepSleepMins": 72,
+    "lightSleepMins": 113,
+    "remSleepMins": 61,
+    "awakeMins": 1,
+    "avgRespirationRate": 14.0,
+    "avgSpO2": 95.0
   },
   "spo2Avg": null,
   "respiration": {
