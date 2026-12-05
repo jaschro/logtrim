@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-12-05T17:44:39Z",
+  "fetchedAt": "2026-12-05T23:50:10Z",
   "today": "2026-12-05",
   "recentActivities": [
+    {
+      "activityId": 25304244828,
+      "date": "2026-12-05",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "durationMins": 121.0,
+      "distanceMiles": 5.46,
+      "avgHR": 83.0,
+      "maxHR": 105.0,
+      "calories": 545.0,
+      "elevationGain": 38.0,
+      "avgPace": 1.2100000381469727,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 3692.003
+        },
+        {
+          "zone": 2,
+          "secsInZone": 40.997
+        },
+        {
+          "zone": 3,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25292612519,
       "date": "2026-12-04",
@@ -153,29 +188,7 @@
       "maxHR": 93.0,
       "calories": 370.0,
       "elevationGain": 4.0,
-      "avgPace": 1.347000002861023,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 2294.219
-        },
-        {
-          "zone": 2,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 3,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 1.347000002861023
     },
     {
       "activityId": 25241218803,
@@ -322,13 +335,13 @@
     }
   ],
   "todayStats": {
-    "steps": 303,
-    "floors": 0.0,
+    "steps": 16717,
+    "floors": 12.44685,
     "restingHR": 44,
-    "activeCalories": 2.0,
-    "bodyBattery": 95,
-    "stressAvg": 16,
-    "weeklySteps": 73378
+    "activeCalories": 515.0,
+    "bodyBattery": 55,
+    "stressAvg": 18,
+    "weeklySteps": 89792
   },
   "trainingReadiness": {
     "score": 92,
@@ -340,7 +353,7 @@
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 181,
+    "moderate": 273,
     "vigorous": 3
   },
   "hrv": {
@@ -361,7 +374,7 @@
   },
   "spo2Avg": 94.0,
   "respiration": {
-    "avgWaking": 15.0,
+    "avgWaking": 14.0,
     "avgSleep": 14.0
   }
 }
