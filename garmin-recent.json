@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-04T22:18:55Z",
-  "today": "2026-12-04",
+  "fetchedAt": "2026-12-05T06:01:44Z",
+  "today": "2026-12-05",
   "recentActivities": [
     {
       "activityId": 25292612519,
@@ -319,47 +319,21 @@
       "calories": 136.0,
       "elevationGain": 12.0,
       "avgPace": 1.2940000295639038
-    },
-    {
-      "activityId": 25146083113,
-      "date": "2026-11-20",
-      "type": "other",
-      "name": "Miami Beach Jog",
-      "durationMins": 17.8,
-      "distanceMiles": 1.54,
-      "avgHR": 134.0,
-      "maxHR": 166.0,
-      "calories": 204.0,
-      "elevationGain": 11.0,
-      "avgPace": 2.309000015258789
-    },
-    {
-      "activityId": 25145947960,
-      "date": "2026-11-20",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "durationMins": 12.8,
-      "distanceMiles": 0.64,
-      "avgHR": 83.0,
-      "maxHR": 90.0,
-      "calories": 65.0,
-      "elevationGain": 3.0,
-      "avgPace": 1.340999960899353
     }
   ],
   "todayStats": {
-    "steps": 2698,
+    "steps": 5759,
     "floors": 0.0,
     "restingHR": 44,
-    "activeCalories": 152.0,
-    "bodyBattery": 74,
-    "stressAvg": 16,
-    "weeklySteps": 78231
+    "activeCalories": 211.0,
+    "bodyBattery": null,
+    "stressAvg": 22,
+    "weeklySteps": 72559
   },
   "trainingReadiness": {
-    "score": 76,
-    "level": "HIGH",
-    "feedback": "LISTEN_TO_YOUR_BODY"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
@@ -385,9 +359,9 @@
     "avgRespirationRate": 14.0,
     "avgSpO2": 95.0
   },
-  "spo2Avg": 93.0,
+  "spo2Avg": null,
   "respiration": {
-    "avgWaking": 14.0,
-    "avgSleep": 14.0
+    "avgWaking": null,
+    "avgSleep": null
   }
 }
