@@ -1,5 +1,26 @@
 [
   {
+    "machineId": "bike-ride",
+    "machine": "Bike Ride",
+    "gym": "Common Machines",
+    "room": "Outdoor Activities",
+    "date": "2026-12-04",
+    "datetime": "2026-12-04 01:39:00 PM",
+    "set": 1,
+    "weight": null,
+    "reps": null,
+    "duration": 31.9,
+    "level": 4.7,
+    "incline": null,
+    "hr": 91,
+    "notes": "Miami Beach ride (Garmin 25292612519; 4.7 mi; +16 ft). All Zone 1 - max minute HR ~98 (Karvonen RHR 46 / max 168).",
+    "zone1": 31.78333333333333,
+    "zone2": null,
+    "zone3": null,
+    "zone4": null,
+    "zone5": null
+  },
+  {
     "machineId": "walk",
     "machine": "Walk",
     "gym": "Common Machines",
