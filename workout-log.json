@@ -1,5 +1,26 @@
 [
   {
+    "machineId": "walk",
+    "machine": "Walk",
+    "gym": "Common Machines",
+    "room": "Outdoor Activities",
+    "date": "2026-12-05",
+    "datetime": "2026-12-05 01:38:00 PM",
+    "set": 1,
+    "weight": null,
+    "reps": null,
+    "duration": 135.8,
+    "level": 5.46,
+    "incline": null,
+    "hr": 83,
+    "notes": "Miami Beach walk (Garmin 25304244828; 5.46 mi; +38 ft). All Zone 1 - max minute HR ~98 (Karvonen RHR 46 / max 168).",
+    "zone1": 135.71666666666664,
+    "zone2": null,
+    "zone3": null,
+    "zone4": null,
+    "zone5": null
+  },
+  {
     "machineId": "bike-ride",
     "machine": "Bike Ride",
     "gym": "Common Machines",
