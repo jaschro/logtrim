@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-12-07T22:29:21Z",
-  "today": "2026-12-07",
+  "fetchedAt": "2026-12-08T09:51:01Z",
+  "today": "2026-12-08",
   "recentActivities": [
+    {
+      "activityId": 25325617405,
+      "date": "2026-12-07",
+      "type": "indoor_cycling",
+      "name": "Indoor Cycling",
+      "durationMins": 42.0,
+      "distanceMiles": null,
+      "avgHR": 120.0,
+      "maxHR": 132.0,
+      "calories": 421.0,
+      "elevationGain": null,
+      "avgPace": 0.0,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 7.278
+        },
+        {
+          "zone": 2,
+          "secsInZone": 675.397
+        },
+        {
+          "zone": 3,
+          "secsInZone": 1835.998
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25320962045,
       "date": "2026-12-07",
@@ -153,29 +188,7 @@
       "maxHR": 98.0,
       "calories": 99.0,
       "elevationGain": 2.0,
-      "avgPace": 1.319000005722046,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 617.317
-        },
-        {
-          "zone": 2,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 3,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 1.319000005722046
     },
     {
       "activityId": 25263655649,
@@ -306,42 +319,29 @@
       "calories": 354.0,
       "elevationGain": 39.0,
       "avgPace": 4.288000106811523
-    },
-    {
-      "activityId": 25173598284,
-      "date": "2026-11-23",
-      "type": "other",
-      "name": "Miami Beach Jog",
-      "durationMins": 66.5,
-      "distanceMiles": 4.46,
-      "avgHR": 120.0,
-      "maxHR": 135.0,
-      "calories": 594.0,
-      "elevationGain": 16.0,
-      "avgPace": 1.7999999523162842
     }
   ],
   "todayStats": {
-    "steps": 6079,
-    "floors": 3.0,
-    "restingHR": 46,
-    "activeCalories": 158.0,
-    "bodyBattery": 69,
-    "stressAvg": 20,
-    "weeklySteps": 86189
+    "steps": 49,
+    "floors": 0.0,
+    "restingHR": 50,
+    "activeCalories": 0.0,
+    "bodyBattery": 11,
+    "stressAvg": 50,
+    "weeklySteps": 78269
   },
   "trainingReadiness": {
-    "score": 94,
-    "level": "HIGH",
-    "feedback": "EXCELLENT_RECOVERY"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 36,
-    "vigorous": null
+    "moderate": 42,
+    "vigorous": 36
   },
   "hrv": {
     "weeklyAvg": 52,
@@ -359,9 +359,9 @@
     "avgRespirationRate": 14.0,
     "avgSpO2": 94.0
   },
-  "spo2Avg": 94.0,
+  "spo2Avg": 95.0,
   "respiration": {
-    "avgWaking": 16.0,
-    "avgSleep": 14.0
+    "avgWaking": 17.0,
+    "avgSleep": 12.0
   }
 }
