@@ -1,7 +1,77 @@
 {
-  "fetchedAt": "2026-12-08T09:51:01Z",
+  "fetchedAt": "2026-12-08T23:06:19Z",
   "today": "2026-12-08",
   "recentActivities": [
+    {
+      "activityId": 25334778497,
+      "date": "2026-12-08",
+      "type": "other",
+      "name": "Miami Beach Jog",
+      "durationMins": 44.4,
+      "distanceMiles": 2.85,
+      "avgHR": 129.0,
+      "maxHR": 169.0,
+      "calories": 474.0,
+      "elevationGain": 24.0,
+      "avgPace": 1.7200000286102295,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 37.002
+        },
+        {
+          "zone": 2,
+          "secsInZone": 103.14
+        },
+        {
+          "zone": 3,
+          "secsInZone": 2115.001
+        },
+        {
+          "zone": 4,
+          "secsInZone": 328.999
+        },
+        {
+          "zone": 5,
+          "secsInZone": 79.0
+        }
+      ]
+    },
+    {
+      "activityId": 25334190086,
+      "date": "2026-12-08",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "durationMins": 11.9,
+      "distanceMiles": 0.65,
+      "avgHR": 82.0,
+      "maxHR": 89.0,
+      "calories": 66.0,
+      "elevationGain": 0.0,
+      "avgPace": 1.4670000076293945,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 330.993
+        },
+        {
+          "zone": 2,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 3,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25325617405,
       "date": "2026-12-07",
@@ -118,29 +188,7 @@
       "maxHR": 105.0,
       "calories": 545.0,
       "elevationGain": 38.0,
-      "avgPace": 1.2100000381469727,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 3692.003
-        },
-        {
-          "zone": 2,
-          "secsInZone": 40.997
-        },
-        {
-          "zone": 3,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 1.2100000381469727
     },
     {
       "activityId": 25292612519,
@@ -153,29 +201,7 @@
       "maxHR": 106.0,
       "calories": 166.0,
       "elevationGain": 16.0,
-      "avgPace": 4.014999866485596,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 1711.364
-        },
-        {
-          "zone": 2,
-          "secsInZone": 60.001
-        },
-        {
-          "zone": 3,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 4.014999866485596
     },
     {
       "activityId": 25272571957,
@@ -322,46 +348,46 @@
     }
   ],
   "todayStats": {
-    "steps": 49,
+    "steps": 11084,
     "floors": 0.0,
-    "restingHR": 50,
-    "activeCalories": 0.0,
-    "bodyBattery": 11,
-    "stressAvg": 50,
-    "weeklySteps": 78269
+    "restingHR": 45,
+    "activeCalories": 561.0,
+    "bodyBattery": 49,
+    "stressAvg": 25,
+    "weeklySteps": 89304
   },
   "trainingReadiness": {
-    "score": null,
-    "level": null,
-    "feedback": null
+    "score": 59,
+    "level": "MODERATE",
+    "feedback": "RECOVERY_IN_PROGRESS"
   },
   "vo2max": {
     "vo2max": 42.0,
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 42,
-    "vigorous": 36
+    "moderate": 62,
+    "vigorous": 80
   },
   "hrv": {
-    "weeklyAvg": 52,
+    "weeklyAvg": 49,
     "lastNight": null,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-07",
-    "durationHours": 6.3,
-    "score": 80,
-    "deepSleepMins": 75,
-    "lightSleepMins": 216,
-    "remSleepMins": 89,
-    "awakeMins": 22,
+    "date": "2026-12-08",
+    "durationHours": 7.6,
+    "score": 91,
+    "deepSleepMins": 93,
+    "lightSleepMins": 292,
+    "remSleepMins": 70,
+    "awakeMins": 2,
     "avgRespirationRate": 14.0,
-    "avgSpO2": 94.0
+    "avgSpO2": 95.0
   },
-  "spo2Avg": 95.0,
+  "spo2Avg": 94.0,
   "respiration": {
-    "avgWaking": 17.0,
-    "avgSleep": 12.0
+    "avgWaking": 15.0,
+    "avgSleep": 14.0
   }
 }
