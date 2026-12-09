@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T23:06:19Z",
-  "today": "2026-12-08",
+  "fetchedAt": "2026-12-09T09:41:08Z",
+  "today": "2026-12-09",
   "recentActivities": [
     {
       "activityId": 25334778497,
@@ -319,58 +319,32 @@
       "calories": 349.0,
       "elevationGain": null,
       "avgPace": 0.0
-    },
-    {
-      "activityId": 25188895477,
-      "date": "2026-11-24",
-      "type": "cycling",
-      "name": "Miami Beach Cycling",
-      "durationMins": 46.8,
-      "distanceMiles": 7.21,
-      "avgHR": 98.0,
-      "maxHR": 118.0,
-      "calories": 285.0,
-      "elevationGain": 21.0,
-      "avgPace": 4.138000011444092
-    },
-    {
-      "activityId": 25186470404,
-      "date": "2026-11-24",
-      "type": "cycling",
-      "name": "Miami Beach Cycling",
-      "durationMins": 63.9,
-      "distanceMiles": 10.22,
-      "avgHR": 96.0,
-      "maxHR": 124.0,
-      "calories": 354.0,
-      "elevationGain": 39.0,
-      "avgPace": 4.288000106811523
     }
   ],
   "todayStats": {
-    "steps": 11084,
+    "steps": 53,
     "floors": 0.0,
-    "restingHR": 45,
-    "activeCalories": 561.0,
-    "bodyBattery": 49,
-    "stressAvg": 25,
-    "weeklySteps": 89304
+    "restingHR": 49,
+    "activeCalories": 0.0,
+    "bodyBattery": 25,
+    "stressAvg": 37,
+    "weeklySteps": 78893
   },
   "trainingReadiness": {
-    "score": 59,
-    "level": "MODERATE",
-    "feedback": "RECOVERY_IN_PROGRESS"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": {
     "vo2max": 42.0,
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 62,
-    "vigorous": 80
+    "moderate": 64,
+    "vigorous": 81
   },
   "hrv": {
-    "weeklyAvg": 49,
+    "weeklyAvg": 47,
     "lastNight": null,
     "status": "BALANCED"
   },
@@ -385,9 +359,9 @@
     "avgRespirationRate": 14.0,
     "avgSpO2": 95.0
   },
-  "spo2Avg": 94.0,
+  "spo2Avg": null,
   "respiration": {
-    "avgWaking": 15.0,
-    "avgSleep": 14.0
+    "avgWaking": 16.0,
+    "avgSleep": 11.0
   }
 }
