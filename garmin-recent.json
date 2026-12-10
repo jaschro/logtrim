@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T09:41:08Z",
-  "today": "2026-12-09",
+  "fetchedAt": "2026-12-10T02:24:06Z",
+  "today": "2026-12-10",
   "recentActivities": [
     {
       "activityId": 25334778497,
@@ -306,29 +306,16 @@
       "calories": 164.0,
       "elevationGain": 16.0,
       "avgPace": 2.305999994277954
-    },
-    {
-      "activityId": 25199742270,
-      "date": "2026-11-25",
-      "type": "indoor_cycling",
-      "name": "Indoor Cycling",
-      "durationMins": 32.1,
-      "distanceMiles": null,
-      "avgHR": 124.0,
-      "maxHR": 148.0,
-      "calories": 349.0,
-      "elevationGain": null,
-      "avgPace": 0.0
     }
   ],
   "todayStats": {
-    "steps": 53,
+    "steps": 6644,
     "floors": 0.0,
     "restingHR": 49,
-    "activeCalories": 0.0,
-    "bodyBattery": 25,
-    "stressAvg": 37,
-    "weeklySteps": 78893
+    "activeCalories": 147.0,
+    "bodyBattery": null,
+    "stressAvg": 30,
+    "weeklySteps": 75157
   },
   "trainingReadiness": {
     "score": null,
@@ -349,19 +336,19 @@
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-08",
-    "durationHours": 7.6,
-    "score": 91,
-    "deepSleepMins": 93,
-    "lightSleepMins": 292,
-    "remSleepMins": 70,
+    "date": "2026-12-09",
+    "durationHours": 5.9,
+    "score": 71,
+    "deepSleepMins": 77,
+    "lightSleepMins": 243,
+    "remSleepMins": 32,
     "awakeMins": 2,
     "avgRespirationRate": 14.0,
-    "avgSpO2": 95.0
+    "avgSpO2": 96.0
   },
   "spo2Avg": null,
   "respiration": {
-    "avgWaking": 16.0,
-    "avgSleep": 11.0
+    "avgWaking": null,
+    "avgSleep": null
   }
 }
