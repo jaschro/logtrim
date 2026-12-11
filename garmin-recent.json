@@ -1,7 +1,77 @@
 {
-  "fetchedAt": "2026-12-10T17:43:33Z",
-  "today": "2026-12-10",
+  "fetchedAt": "2026-12-11T08:53:32Z",
+  "today": "2026-12-11",
   "recentActivities": [
+    {
+      "activityId": 25359112729,
+      "date": "2026-12-10",
+      "type": "walking",
+      "name": "Laguna Beach Walking",
+      "durationMins": 79.6,
+      "distanceMiles": 3.23,
+      "avgHR": 86.0,
+      "maxHR": 116.0,
+      "calories": 359.0,
+      "elevationGain": 89.0,
+      "avgPace": 1.0880000591278076,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 1933.002
+        },
+        {
+          "zone": 2,
+          "secsInZone": 487.0
+        },
+        {
+          "zone": 3,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
+    {
+      "activityId": 25355710930,
+      "date": "2026-12-10",
+      "type": "walking",
+      "name": "Laguna Beach Walking",
+      "durationMins": 59.7,
+      "distanceMiles": 2.68,
+      "avgHR": 85.0,
+      "maxHR": 121.0,
+      "calories": 287.0,
+      "elevationGain": 60.0,
+      "avgPace": 1.2070000171661377,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 1797.993
+        },
+        {
+          "zone": 2,
+          "secsInZone": 71.001
+        },
+        {
+          "zone": 3,
+          "secsInZone": 9.999
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25334778497,
       "date": "2026-12-08",
@@ -118,29 +188,7 @@
       "maxHR": 101.0,
       "calories": 208.0,
       "elevationGain": 9.0,
-      "avgPace": 1.2730000019073486,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 175.001
-        },
-        {
-          "zone": 2,
-          "secsInZone": 20.0
-        },
-        {
-          "zone": 3,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 1.2730000019073486
     },
     {
       "activityId": 25314171883,
@@ -153,29 +201,7 @@
       "maxHR": 124.0,
       "calories": 205.0,
       "elevationGain": 12.0,
-      "avgPace": 1.1959999799728394,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 2291.863
-        },
-        {
-          "zone": 2,
-          "secsInZone": 162.0
-        },
-        {
-          "zone": 3,
-          "secsInZone": 12.999
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 1.1959999799728394
     },
     {
       "activityId": 25304244828,
@@ -293,29 +319,16 @@
       "calories": 135.0,
       "elevationGain": 2.0,
       "avgPace": 1.340999960899353
-    },
-    {
-      "activityId": 25207258842,
-      "date": "2026-11-26",
-      "type": "other",
-      "name": "Miami Beach Jog",
-      "durationMins": 14.3,
-      "distanceMiles": 1.23,
-      "avgHR": 131.0,
-      "maxHR": 166.0,
-      "calories": 164.0,
-      "elevationGain": 16.0,
-      "avgPace": 2.305999994277954
     }
   ],
   "todayStats": {
-    "steps": null,
-    "floors": 0.0,
-    "restingHR": 50,
-    "activeCalories": 0.0,
-    "bodyBattery": 38,
-    "stressAvg": 27,
-    "weeklySteps": 76625
+    "steps": 22997,
+    "floors": 48.65978,
+    "restingHR": 47,
+    "activeCalories": 604.0,
+    "bodyBattery": null,
+    "stressAvg": 29,
+    "weeklySteps": 97351
   },
   "trainingReadiness": {
     "score": null,
@@ -327,7 +340,7 @@
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 64,
+    "moderate": 159,
     "vigorous": 81
   },
   "hrv": {
@@ -336,19 +349,19 @@
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-09",
-    "durationHours": 5.9,
-    "score": 71,
-    "deepSleepMins": 77,
-    "lightSleepMins": 243,
-    "remSleepMins": 32,
-    "awakeMins": 2,
+    "date": "2026-12-10",
+    "durationHours": 9.6,
+    "score": 81,
+    "deepSleepMins": 78,
+    "lightSleepMins": 422,
+    "remSleepMins": 74,
+    "awakeMins": 30,
     "avgRespirationRate": 14.0,
-    "avgSpO2": 96.0
+    "avgSpO2": 95.0
   },
-  "spo2Avg": 92.0,
+  "spo2Avg": null,
   "respiration": {
-    "avgWaking": 15.0,
-    "avgSleep": 11.0
+    "avgWaking": null,
+    "avgSleep": null
   }
 }
