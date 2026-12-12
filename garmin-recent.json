@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T08:53:32Z",
-  "today": "2026-12-11",
+  "fetchedAt": "2026-12-12T02:08:57Z",
+  "today": "2026-12-12",
   "recentActivities": [
     {
       "activityId": 25359112729,
@@ -306,29 +306,16 @@
       "calories": 483.0,
       "elevationGain": 0.0,
       "avgPace": null
-    },
-    {
-      "activityId": 25218742263,
-      "date": "2026-11-27",
-      "type": "walking",
-      "name": "Jupiter Walking",
-      "durationMins": 26.2,
-      "distanceMiles": 1.31,
-      "avgHR": 84.0,
-      "maxHR": 96.0,
-      "calories": 135.0,
-      "elevationGain": 2.0,
-      "avgPace": 1.340999960899353
     }
   ],
   "todayStats": {
-    "steps": 22997,
-    "floors": 48.65978,
+    "steps": 3297,
+    "floors": 1.14337,
     "restingHR": 47,
-    "activeCalories": 604.0,
+    "activeCalories": 47.0,
     "bodyBattery": null,
-    "stressAvg": 29,
-    "weeklySteps": 97351
+    "stressAvg": 25,
+    "weeklySteps": 94373
   },
   "trainingReadiness": {
     "score": null,
@@ -349,15 +336,15 @@
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-10",
-    "durationHours": 9.6,
-    "score": 81,
-    "deepSleepMins": 78,
-    "lightSleepMins": 422,
-    "remSleepMins": 74,
-    "awakeMins": 30,
-    "avgRespirationRate": 14.0,
-    "avgSpO2": 95.0
+    "date": "2026-12-11",
+    "durationHours": 7.7,
+    "score": 90,
+    "deepSleepMins": 117,
+    "lightSleepMins": 285,
+    "remSleepMins": 60,
+    "awakeMins": 5,
+    "avgRespirationRate": 13.0,
+    "avgSpO2": 93.0
   },
   "spo2Avg": null,
   "respiration": {
