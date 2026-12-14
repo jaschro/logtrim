@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-12-13T07:19:05Z",
-  "today": "2026-12-13",
+  "fetchedAt": "2026-12-14T00:31:30Z",
+  "today": "2026-12-14",
   "recentActivities": [
+    {
+      "activityId": 25386250023,
+      "date": "2026-12-13",
+      "type": "walking",
+      "name": "Los Angeles Walking",
+      "durationMins": 54.0,
+      "distanceMiles": 2.69,
+      "avgHR": 89.0,
+      "maxHR": 121.0,
+      "calories": 324.0,
+      "elevationGain": 18.0,
+      "avgPace": 1.3380000591278076,
+      "hrZones": [
+        {
+          "zone": 1,
+          "secsInZone": 2983.023
+        },
+        {
+          "zone": 2,
+          "secsInZone": 18.0
+        },
+        {
+          "zone": 3,
+          "secsInZone": 23.0
+        },
+        {
+          "zone": 4,
+          "secsInZone": 0.0
+        },
+        {
+          "zone": 5,
+          "secsInZone": 0.0
+        }
+      ]
+    },
     {
       "activityId": 25359112729,
       "date": "2026-12-10",
@@ -153,29 +188,7 @@
       "maxHR": 132.0,
       "calories": 421.0,
       "elevationGain": null,
-      "avgPace": 0.0,
-      "hrZones": [
-        {
-          "zone": 1,
-          "secsInZone": 7.278
-        },
-        {
-          "zone": 2,
-          "secsInZone": 675.397
-        },
-        {
-          "zone": 3,
-          "secsInZone": 1835.998
-        },
-        {
-          "zone": 4,
-          "secsInZone": 0.0
-        },
-        {
-          "zone": 5,
-          "secsInZone": 0.0
-        }
-      ]
+      "avgPace": 0.0
     },
     {
       "activityId": 25320962045,
@@ -280,42 +293,16 @@
       "calories": 370.0,
       "elevationGain": 4.0,
       "avgPace": 1.347000002861023
-    },
-    {
-      "activityId": 25241218803,
-      "date": "2026-11-29",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "durationMins": 34.8,
-      "distanceMiles": 1.64,
-      "avgHR": 84.0,
-      "maxHR": 100.0,
-      "calories": 168.0,
-      "elevationGain": 10.0,
-      "avgPace": 1.2640000581741333
-    },
-    {
-      "activityId": 25239713978,
-      "date": "2026-11-29",
-      "type": "multi_sport",
-      "name": "Multisport",
-      "durationMins": 46.3,
-      "distanceMiles": null,
-      "avgHR": null,
-      "maxHR": 141.0,
-      "calories": 483.0,
-      "elevationGain": 0.0,
-      "avgPace": null
     }
   ],
   "todayStats": {
-    "steps": 2256,
-    "floors": 1.10827,
-    "restingHR": 47,
-    "activeCalories": 23.0,
+    "steps": 8477,
+    "floors": 8.0,
+    "restingHR": 46,
+    "activeCalories": 310.0,
     "bodyBattery": null,
-    "stressAvg": 22,
-    "weeklySteps": 74645
+    "stressAvg": 25,
+    "weeklySteps": 73495
   },
   "trainingReadiness": {
     "score": null,
@@ -327,8 +314,8 @@
     "fitnessAge": null
   },
   "intensityMinutes": {
-    "moderate": 159,
-    "vigorous": 81
+    "moderate": null,
+    "vigorous": null
   },
   "hrv": {
     "weeklyAvg": 47,
@@ -336,15 +323,15 @@
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-12",
-    "durationHours": 8.9,
+    "date": "2026-12-13",
+    "durationHours": 7.6,
     "score": 93,
-    "deepSleepMins": 108,
-    "lightSleepMins": 297,
-    "remSleepMins": 131,
-    "awakeMins": 23,
+    "deepSleepMins": 107,
+    "lightSleepMins": 265,
+    "remSleepMins": 84,
+    "awakeMins": 1,
     "avgRespirationRate": 14.0,
-    "avgSpO2": 94.0
+    "avgSpO2": 95.0
   },
   "spo2Avg": null,
   "respiration": {
